@@ -607,5 +607,13 @@
     "date": "2026-11-24",
     "description": "Portabilidade Mauro Molchansky. Valor R$ 844.967,17",
     "createdAt": 1
+  },
+  {
+    "id": "e080",
+    "type": "imprensa",
+    "date": "2026-12-04",
+    "description": "CNN Brasil Money, Abertura de Mercado. Mercado espera sinais da agenda fiscal de Trabuco",
+    "image": "assets/cnn-brasil-money-agenda-fiscal-trabuco.png",
+    "createdAt": 1
   }
 ]
