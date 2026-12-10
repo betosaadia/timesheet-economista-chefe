@@ -615,5 +615,12 @@
     "description": "CNN Brasil Money, Abertura de Mercado. Mercado espera sinais da agenda fiscal de Trabuco",
     "image": "assets/cnn-brasil-money-agenda-fiscal-trabuco.png",
     "createdAt": 1
+  },
+  {
+    "id": "e081",
+    "type": "captacao",
+    "date": "2026-12-15",
+    "description": "Fred (55922). Valor 1 MM",
+    "createdAt": 1
   }
 ]
