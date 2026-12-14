@@ -638,5 +638,13 @@
     "clientCode": "Daniela Gragnato (19086006)",
     "description": "",
     "createdAt": 2
+  },
+  {
+    "id": "e084",
+    "type": "imprensa",
+    "date": "2026-12-11",
+    "description": "Jornal Hoje",
+    "image": "assets/jornal-hoje-11dez.png",
+    "createdAt": 1
   }
 ]
