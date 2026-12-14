@@ -622,5 +622,21 @@
     "date": "2026-12-15",
     "description": "Fred (55922). Valor 1 MM",
     "createdAt": 1
+  },
+  {
+    "id": "e082",
+    "type": "call",
+    "date": "2026-12-08",
+    "clientCode": "Mariana Soares dos Santos (7329336 e 17461868)",
+    "description": "",
+    "createdAt": 1
+  },
+  {
+    "id": "e083",
+    "type": "call",
+    "date": "2026-12-08",
+    "clientCode": "Daniela Gragnato (19086006)",
+    "description": "",
+    "createdAt": 2
   }
 ]
