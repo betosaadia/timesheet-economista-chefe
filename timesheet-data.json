@@ -670,5 +670,13 @@
     "clientCode": "Jorge Pizarro 597354",
     "description": "Tentativa bem sucedida de retenção",
     "createdAt": 2
+  },
+  {
+    "id": "e088",
+    "type": "call",
+    "date": "2026-12-16",
+    "clientCode": "Sergio e Ricardo Soutelinho",
+    "description": "",
+    "createdAt": 1
   }
 ]
