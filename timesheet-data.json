@@ -662,5 +662,13 @@
     "clientCode": "Jorge Pizarro 597354",
     "description": "Tentativa bem sucedida de retenção",
     "createdAt": 1
+  },
+  {
+    "id": "e087",
+    "type": "call",
+    "date": "2026-12-14",
+    "clientCode": "Jorge Pizarro 597354",
+    "description": "Tentativa bem sucedida de retenção",
+    "createdAt": 2
   }
 ]
